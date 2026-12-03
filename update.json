@@ -1,0 +1,11 @@
+{
+  "version": "1.0.1",
+  "package": "dist/ymlk-paystack-order-guard-1.0.1.zip",
+  "description": "Stops paid Paystack orders being auto-cancelled by checking with Paystack first.",
+  "homepage": "https://ymlktechnologies.com",
+  "requires": "6.0",
+  "tested": "7.1",
+  "requires_php": "7.4",
+  "released": "2026-12-03",
+  "changelog": "<h4>1.0.1</h4><ul><li>Automatic updates from GitHub.</li></ul>"
+}
